@@ -3,7 +3,7 @@
 ## The Four-Digit Code: Chinese Telegraphy and the Making of Machine-Readable Chinese, 1870–1949
 
 **Liu Chenyang (individual)**  
-**Supervisor: Prof. Bo An**  
+**Supervisor: Bo An**  
 **11 December 2026**
 
 ---
