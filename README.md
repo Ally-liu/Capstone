@@ -1,6 +1,6 @@
 # DHG601 Capstone — The Four-Digit Code
 
-MA in Digital History in Global Asia, Lingang University, 2026–27.
+MA in Digital History in Global Asia, Lingnan University, 2026–27.
 
 **Project title:** The Four-Digit Code: Chinese Telegraphy and the Making of Machine-Readable Chinese, 1870–1949
 
