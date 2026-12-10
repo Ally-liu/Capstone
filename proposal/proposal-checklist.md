@@ -2,7 +2,7 @@
 
 **File:** `DHG601_Proposal_LiuChenyang_EN.docx` / `.md`
 
-**Title:** The Four-Digit Code: Chinese Telegraphy and the Making of Machine-Readable Chinese, 1870–1949
+**Title:** A Grid of Ten Thousand: The Chinese Telegraph Code and the Remaking of a Script, 1870–1949
 
 **Word count:** c. 2,046 English words (excluding bibliography), above the 1,500-word minimum.
 

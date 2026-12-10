@@ -1,6 +1,6 @@
 # DHG601 Capstone Project Proposal
 
-## The Four-Digit Code: Chinese Telegraphy and the Making of Machine-Readable Chinese, 1870–1949
+## A Grid of Ten Thousand: The Chinese Telegraph Code and the Remaking of a Script, 1870–1949
 
 **Liu Chenyang (individual)**  
 **Supervisor: Bo An**  
@@ -10,7 +10,7 @@
 
 ## Abstract
 
-The four-digit Chinese telegraph code, devised in 1870 and printed in the first Chinese telegraph codebook of 1871, was the first system that made Chinese characters routinely machine-readable. This project studies the codebook as an epistemic infrastructure: a paper grid of ten thousand numbered slots that allowed Chinese to travel by wire, while also standardizing what Chinese could be transmitted. Drawing on surviving copies of the 1871 *Dianbao shuji* 电报书籍, Viguier's 1873 *Dianbao xinshu* 电报新书, later Qing and Republican codebooks, telegraph administration records, company maps, and a pilot corpus of telegrams, it asks how the code was made, how it circulated between Copenhagen, Shanghai, Hong Kong, and the Chinese state, and what it did to the language. The digital component is a public web application, *The Four-Digit Code*, with an encoder/decoder, a comparative codebook edition, a visual "code space" of all ten thousand slots, a map of the telegraph network, a 2.5D telegraph office simulation, and a searchable corpus of decoded telegrams. A companion dataset will record character–code mappings across editions, stations and lines, tariffs, and telegram metadata. The dissertation argues that machine-readable Chinese did not begin with the computer but with the telegraph, and that the codebook's four-digit grid is a forgotten ancestor of later encoding standards and input methods.
+The four-digit Chinese telegraph code, devised in 1870 and printed in the first Chinese telegraph codebook of 1871, was the first system that made Chinese characters routinely machine-readable. This project studies the codebook as an epistemic infrastructure: a paper grid of ten thousand numbered slots that allowed Chinese to travel by wire, while also standardizing what Chinese could be transmitted. Drawing on surviving copies of the 1871 *Dianbao shuji* 电报书籍, Viguier's 1873 *Dianbao xinshu* 电报新书, later Qing and Republican codebooks, telegraph administration records, company maps, and a pilot corpus of telegrams, it asks how the code was made, how it circulated between Copenhagen, Shanghai, Hong Kong, and the Chinese state, and what it did to the language. The digital component is a public web application, *A Grid of Ten Thousand*, with an encoder/decoder, a comparative codebook edition, a visual "code space" of all ten thousand slots, a map of the telegraph network, a 2.5D telegraph office simulation, and a searchable corpus of decoded telegrams. A companion dataset will record character–code mappings across editions, stations and lines, tariffs, and telegram metadata. The dissertation argues that machine-readable Chinese did not begin with the computer but with the telegraph, and that the codebook's four-digit grid is a forgotten ancestor of later encoding standards and input methods.
 
 ---
 
@@ -92,7 +92,7 @@ The project combines source criticism, database construction, spatial analysis, 
 
 ## 6. Digital Outputs
 
-1. **Web application, *The Four-Digit Code***: encoder/decoder, comparative codebook, code space, network map, telegraph office, corpus.
+1. **Web application, *A Grid of Ten Thousand***: encoder/decoder, comparative codebook, code space, network map, telegraph office, corpus.
 2. **Dataset**: character–code mappings across editions (CSV/JSON), stations and lines (GeoJSON), tariffs, telegram metadata.
 3. **Digital edition**: 30–50 pages of the codebook with images and transcription (IIIF/TEI), if permissions allow; otherwise a complete code-table browser.
 4. **API and documentation**: for reuse by historians and developers.

@@ -1,8 +1,8 @@
-# DHG601 Capstone — The Four-Digit Code
+# DHG601 Capstone — A Grid of Ten Thousand
 
 MA in Digital History in Global Asia, Lingnan University, 2026–27.
 
-**Project title:** The Four-Digit Code: Chinese Telegraphy and the Making of Machine-Readable Chinese, 1870–1949
+**Project title:** A Grid of Ten Thousand: The Chinese Telegraph Code and the Remaking of a Script, 1870–1949
 
 **Student:** Liu Chenyang (individual)
 
